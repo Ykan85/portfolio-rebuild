@@ -1,0 +1,271 @@
+hr{
+  width:100%;
+  background-color: #393E46;
+height: 1px;
+}
+
+.btn-absolute {
+  width: 96px;
+  height: 96px;
+  position: absolute;
+  left: calc((100% - 540px) / 2 );
+  transform: translateX(-50%);
+  top: 838px;
+  background-color: #393E46;
+  color: white;
+
+  @media (max-width: 1245px) {
+    top:1438px;
+  }
+  @media (max-width: 760px)  {
+    top: 1238px;
+  }
+  @media (max-width: 700px)  {
+    left: calc((100% - 240px) / 2 );
+  }
+
+  @media (max-width: 550px)  {
+    width: 70px;
+    height: 70px;
+  }
+
+  img{
+    @media (max-width: 550px) {
+      width: 15px;
+    }
+  }
+}
+
+.main{
+  &__creative{
+    margin-top: 202px;
+    @include flex(row,center,start,wrap-reverse);
+    column-gap: 42px;
+  }
+
+
+  &__info{
+    margin:346px 0 0 0;
+    @include flex(row,center,start,wrap-reverse);
+    column-gap: 179px;
+    row-gap: 200px;
+    border-bottom: #393E46 1px solid;
+    @media (max-width: 550px) {
+      row-gap: 100px;
+    }
+  }
+
+  &__skills{
+    margin: 132px 0 0 0;
+    position: relative;
+    padding: 269px 129px;
+    @include flex(row,start,center);
+    background-color: #222831;
+    z-index: 1;
+    @media (max-width: 550px)  {
+    padding:  50px 0px;
+    }
+  }
+
+  &__skills::after{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("blocks/main/img/vector-3.png");
+    left: 0;
+    width: 100%;
+    z-index: -1;
+    pointer-events: none;
+  }
+}
+
+.creative{
+  &__content-cont{
+    @include flex();
+    column-gap: 20px;
+  }
+
+  &__img-cont{
+    @media (max-width: 760px) {
+      width: 400px;
+    }
+
+    @media (max-width: 550px) {
+      width: 250px;
+    }
+  }
+
+
+}
+
+
+
+
+.content-cont{
+  &__img-cont{
+    img{
+ @media (max-width: 760px) {
+   width: 60px;
+ }
+    }
+  }
+&__text-cont{
+@include flex(column,start,start );
+  row-gap: 48px;
+}
+}
+
+.text-cont{
+  &__title{
+    h1{
+      font-size: 96px;
+      @media (max-width: 760px) {
+        font-size: 46px;
+      }
+    }
+  }
+
+  &__btn-cont{
+@include flex(row,center,center);
+column-gap: 24px;
+  }
+}
+
+
+
+.btn-cont{
+  .btn{
+@include flex(row,center,center);
+    gap: 10px;
+padding: 10px 32px;
+    @media (max-width: 550px) {
+      padding: 10px 12px;
+    }
+  }
+
+  .btn--1{
+    background-color: #00adb5;
+  }
+
+  .btn--2{
+    background-color:#393E46;
+  }
+}
+
+
+
+
+.info{
+  &__content-text{
+    @include flex(column,center,start);
+  }
+
+  &__title{
+    width: 100%;
+    font-size: 64px;
+    @media (max-width:550px) {
+      font-size: 46px;
+      text-align: center;
+    }
+  }
+
+  &__text{
+    text-align:start;
+    width:369px;
+
+
+    p{
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #cccbcb;
+@media (max-width: 550px) {
+  text-align: center;
+  font-size: 14px;
+}
+    }
+
+    img{
+      position: relative;
+      top: -390px;
+      @media (max-width: 550px) {
+        top: -290px;
+      }
+    }
+
+  }
+}
+
+.skills{
+  &__skills-cont{
+    @include flex(column,center,start);
+    row-gap: 44px;
+    @media (max-width: 550px) {
+      @include flex(column,center,center);
+    }
+  }
+
+  &__card-cont{
+    @include flex(row,center,start,wrap);
+    column-gap: 48px;
+    row-gap: 50px;
+  }
+}
+
+.skills-cont{
+  &__skills-text{
+    @include flex(column,start,start);
+    gap: 16px;
+  }
+}
+
+.skills-text{
+  &__title{
+    width: 100%;
+    h1{
+      font-size: 64px;
+      @media (max-width: 550px) {
+        font-size: 36px;
+        text-align: center;
+      }
+    }
+  }
+
+  &__skills-btn-cont{
+    @include flex(center,start,wrap);
+    column-gap: 16px;
+  }
+}
+
+.skills-btn{
+  &__btn{
+    border-radius: 24px;
+    padding: 16px;
+    font-size: 18px;
+    background-color: rgba(57, 62, 70, 0.4);
+  }
+
+}
+
+.skills-card{
+&__card{
+  width: 368px;
+  height: 280px;
+  @include flex();
+  padding: 61px 51px;
+  background-color: rgba(57, 62, 70, 0.5);
+  @media (max-width: 760px) {
+    padding: 31px 33px;
+    width: 268px;
+  }
+
+  @media (max-width: 550px) {
+    padding: 21px 23px;
+    width: 228px;
+  }
+
+}
+
+}
+
+

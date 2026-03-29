@@ -1,0 +1,28 @@
+.header{
+  width: 100%;
+  padding: 48px 96px;
+@include flex(row, space-between, center,wrap);
+  border-bottom: 1px solid rgba(238, 238, 238, 0.1);
+  &__nav{
+    @include flex(row, center, center);
+
+  }
+  @media (max-width: 550px) {
+    flex-direction: column;
+    row-gap: 49px;
+  }
+}
+
+.nav{
+  &__list{
+    @include flex(row, center, center,wrap);
+    column-gap: 49px;
+
+    @media (max-width: 550px) {
+      flex-direction: column;
+      row-gap: 49px;
+    }
+    }
+}
+
+

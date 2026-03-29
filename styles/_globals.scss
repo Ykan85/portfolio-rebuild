@@ -1,0 +1,31 @@
+*{
+  color: white;
+}
+
+body{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: #222831;
+}
+
+body:after {
+  margin: 0 0 0 -540px;
+  content: "";
+  position: fixed;
+  top: 0;
+  width: 0.5px;
+  height: 100%;
+  background: rgba(238, 238, 238, 0.1);
+  pointer-events: none;
+  z-index: -10;
+  @media (max-width: 700px)  {
+    margin: 0 0 0 -240px;
+  }
+}
+
+body>*{
+  width: 100%;
+  max-width: 1920px;
+}
